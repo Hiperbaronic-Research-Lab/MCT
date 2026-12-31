@@ -1,0 +1,51 @@
+Proprietary License — All Rights Reserved
+
+Copyright (c) 2026 Mateus Floro — Hiperbaronic Research Lab
+Contact: hiperbaronic@deepbass.live
+
+ALL RIGHTS RESERVED.
+
+1. Scope of Proprietary Rights
+   All materials in this repository — including, without limitation, technical
+   reports, benchmark documentation, figures, logos, brand assets, and any
+   associated research artifacts concerning MCT (Continuous Tropical Memory /
+   Memória Contínua Tropical), MCT Hybrid, and HPX — are the exclusive
+   intellectual property of Mateus Floro / Hiperbaronic Research Lab.
+
+2. Permitted Use
+   You may view this repository for personal, academic, or institutional review,
+   and cite the publicly reported benchmark results with clear attribution to
+   "Hiperbaronic Research Lab (Mateus Floro)".
+
+3. Restrictions
+   Except as expressly permitted in Section 2 or authorized in writing by
+   Mateus Floro / Hiperbaronic Research Lab, no license or right is granted,
+   whether by implication, estoppel, or otherwise, to:
+   - copy, reproduce, redistribute, republish, or mirror the contents;
+   - modify, adapt, or create derivative works;
+   - use the brand assets, logos, or names for commercial or endorsement purposes;
+   - use these materials to build, replicate, or train competing proprietary or
+     commercial systems or automated cloning workflows.
+
+4. Future Releases & API Access
+   Any future access to MCT models (including via dedicated server API or any
+   subsequent open release) will be governed by separate terms explicitly
+   published at the time of release.
+
+5. No Warranty
+   All documentation and empirical results are provided "AS IS", without
+   warranty of any kind, express or implied.
+
+---
+
+Licença Proprietária — Todos os Direitos Reservados
+
+Copyright (c) 2026 Mateus Floro — Hiperbaronic Research Lab
+Contato: hiperbaronic@deepbass.live
+
+Todos os direitos sobre relatórios técnicos, gráficos, logotipos, ativos de
+marca e demais materiais deste repositório são reservados exclusivamente a
+Mateus Floro / Hiperbaronic Research Lab. É permitida apenas a leitura para
+fins informativos ou revisão acadêmica, bem como a citação dos resultados
+públicos com a devida atribuição. Qualquer reprodução, redistribuição,
+modificação, uso comercial ou derivação exige autorização prévia por escrito.
